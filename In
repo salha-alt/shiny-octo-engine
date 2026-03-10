@@ -1,0 +1,385 @@
+<!doctype html>
+<html lang="ar" dir="rtl" class="h-full">
+ <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>يوم العلم السعودي 🇸🇦</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&amp;family=Tajawal:wght@400;500;700;800&amp;display=swap" rel="stylesheet">
+  <style>
+    @keyframes flagWave {
+      0%, 100% { transform: rotate(-2deg) scale(1); }
+      50% { transform: rotate(2deg) scale(1.02); }
+    }
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes shimmer {
+      0% { background-position: -200% center; }
+      100% { background-position: 200% center; }
+    }
+    @keyframes pulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.7; }
+    }
+    @keyframes starTwinkle {
+      0%, 100% { opacity: 0.3; transform: scale(0.8); }
+      50% { opacity: 1; transform: scale(1.2); }
+    }
+    .flag-wave { animation: flagWave 4s ease-in-out infinite; }
+    .fade-in-up { animation: fadeInUp 0.8s ease-out forwards; }
+    .shimmer-text {
+      background: linear-gradient(90deg, #006c35 0%, #ffd700 50%, #006c35 100%);
+      background-size: 200% auto;
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      animation: shimmer 3s linear infinite;
+    }
+    .pulse-glow { animation: pulse 2s ease-in-out infinite; }
+    .star { animation: starTwinkle 2s ease-in-out infinite; }
+    .certificate-bg {
+      background: linear-gradient(135deg, #fefefe 0%, #f8f4e8 50%, #fefefe 100%);
+      border: 8px double #006c35;
+    }
+    .nav-btn {
+      transition: all 0.3s ease;
+    }
+    .nav-btn:hover {
+      transform: scale(1.05);
+    }
+    .nav-btn.active {
+      background: #006c35;
+      color: white;
+    }
+    .option-btn {
+      transition: all 0.3s ease;
+    }
+    .option-btn:hover:not(:disabled) {
+      transform: translateX(-5px);
+      box-shadow: 0 4px 15px rgba(0, 108, 53, 0.3);
+    }
+    .option-btn.correct {
+      background: linear-gradient(135deg, #006c35, #00a651) !important;
+      color: white !important;
+      border-color: #006c35 !important;
+    }
+    .option-btn.wrong {
+      background: linear-gradient(135deg, #dc2626, #ef4444) !important;
+      color: white !important;
+      border-color: #dc2626 !important;
+    }
+    body { 
+      box-sizing: border-box;
+      font-family: 'Tajawal', sans-serif;
+    }
+  </style>
+  <script src="/_sdk/data_sdk.js" type="text/javascript"></script>
+  <script src="/_sdk/element_sdk.js" type="text/javascript"></script>
+ </head>
+ <body class="h-full overflow-auto">
+  <div id="app" class="w-full min-h-full bg-gradient-to-br from-green-900 via-green-800 to-green-950 relative"><!-- Decorative Stars -->
+   <div class="absolute inset-0 overflow-hidden pointer-events-none">
+    <div class="star absolute top-10 right-20 text-yellow-400 text-2xl" style="animation-delay: 0s;">
+     ✦
+    </div>
+    <div class="star absolute top-32 left-16 text-yellow-300 text-xl" style="animation-delay: 0.5s;">
+     ✧
+    </div>
+    <div class="star absolute top-20 left-1/3 text-yellow-400 text-lg" style="animation-delay: 1s;">
+     ✦
+    </div>
+    <div class="star absolute bottom-40 right-1/4 text-yellow-300 text-2xl" style="animation-delay: 1.5s;">
+     ✧
+    </div>
+    <div class="star absolute bottom-20 left-20 text-yellow-400 text-xl" style="animation-delay: 0.3s;">
+     ✦
+    </div>
+   </div><!-- Navigation -->
+   <nav class="sticky top-0 z-50 bg-green-900/95 backdrop-blur-sm border-b-2 border-yellow-500/30 px-4 py-3">
+    <div class="max-w-4xl mx-auto flex flex-wrap justify-center gap-2"><button onclick="showSection('home')" class="nav-btn active px-4 py-2 rounded-full bg-green-800 text-white font-bold text-sm" data-section="home">🏠 الرئيسية</button> <button onclick="showSection('quiz')" class="nav-btn px-4 py-2 rounded-full bg-green-800 text-white font-bold text-sm" data-section="quiz">📝 الاختبار</button> <button onclick="showSection('certificate')" class="nav-btn px-4 py-2 rounded-full bg-green-800 text-white font-bold text-sm" data-section="certificate">🏅 الشهادة</button> <button onclick="showSection('prayer')" class="nav-btn px-4 py-2 rounded-full bg-green-800 text-white font-bold text-sm" data-section="prayer">🤲 الدعاء</button>
+    </div>
+   </nav><!-- Main Content -->
+   <main class="max-w-4xl mx-auto px-4 py-8"><!-- Home Section -->
+    <section id="home-section" class="fade-in-up">
+     <h1 class="text-3xl md:text-5xl font-bold text-center mb-2 shimmer-text" style="font-family: 'Amiri', serif;">🇸🇦 يوم العلم السعودي 🇸🇦</h1>
+     <p class="text-center text-yellow-100 text-lg md:text-xl mb-8 max-w-2xl mx-auto leading-relaxed">نحتفي براية التوحيد التي ترمز للعزة والكرامة والتاريخ المجيد للمملكة العربية السعودية</p><!-- Registration Card -->
+     <div class="bg-white/10 backdrop-blur rounded-2xl p-8 md:p-12 border-2 border-yellow-500/50 mb-8 max-w-2xl mx-auto">
+      <h2 class="text-2xl font-bold text-yellow-400 text-center mb-8" style="font-family: 'Amiri', serif;">🎓 بيانات الطالب</h2><!-- Student Name -->
+      <div class="mb-6"><label class="block text-yellow-200 font-bold mb-4 text-lg">اسم الطالب/ة:</label> <input type="text" id="home-name-input" placeholder="أدخل اسم الطالب..." class="w-full px-6 py-4 rounded-xl bg-white/95 text-green-900 font-bold text-lg text-center focus:outline-none focus:ring-4 focus:ring-yellow-400 placeholder-green-300" oninput="updateHomeName()">
+      </div><!-- School Name -->
+      <div class="mb-6"><label class="block text-yellow-200 font-bold mb-4 text-lg">المدرسة:</label> <input type="text" id="home-school-input" value="المدرسة الأولى ببارق للطفولة المبكرة" placeholder="اسم المدرسة..." class="w-full px-6 py-4 rounded-xl bg-white/95 text-green-900 font-bold text-lg text-center focus:outline-none focus:ring-4 focus:ring-yellow-400 placeholder-green-300" oninput="updateHomeSchool()">
+      </div><!-- Guidance Teacher -->
+      <div class="mb-8"><label class="block text-yellow-200 font-bold mb-4 text-lg">الموجهة الطلابية:</label> <input type="text" id="home-guide-input" value="عائشة أحمد البارقي" placeholder="اسم الموجهة..." class="w-full px-6 py-4 rounded-xl bg-white/95 text-green-900 font-bold text-lg text-center focus:outline-none focus:ring-4 focus:ring-yellow-400 placeholder-green-300" oninput="updateHomeGuide()">
+      </div>
+      <div class="text-center"><button onclick="proceedToQuiz()" class="bg-gradient-to-r from-yellow-500 to-yellow-600 hover:from-yellow-400 hover:to-yellow-500 text-green-900 font-bold text-lg px-8 py-4 rounded-full shadow-lg transform hover:scale-105 transition-all w-full">المتابعة 🚀</button>
+      </div>
+     </div>
+    </section><!-- Quiz Section -->
+    <section id="quiz-section" class="hidden fade-in-up">
+     <h2 class="text-2xl md:text-3xl font-bold text-center text-yellow-400 mb-6" style="font-family: 'Amiri', serif;">📝 اختبر معلوماتك عن علم المملكة</h2><!-- Progress -->
+     <div class="bg-white/10 rounded-full h-3 mb-6 overflow-hidden">
+      <div id="progress-bar" class="bg-gradient-to-r from-yellow-400 to-yellow-600 h-full transition-all duration-500" style="width: 0%"></div>
+     </div>
+     <p id="progress-text" class="text-center text-yellow-200 mb-6">السؤال 1 من 3</p><!-- Quiz Container -->
+     <div id="quiz-container" class="bg-white/10 backdrop-blur rounded-2xl p-6 border border-yellow-500/30"></div><!-- Results -->
+     <div id="quiz-results" class="hidden text-center">
+      <div class="bg-white/10 backdrop-blur rounded-2xl p-8 border border-yellow-500/30">
+       <div class="text-6xl mb-4">
+        🏆
+       </div>
+       <h3 class="text-2xl font-bold text-yellow-400 mb-4">أحسنت!</h3>
+       <p id="score-text" class="text-xl text-white mb-6"></p>
+       <div class="flex flex-wrap justify-center gap-4"><button onclick="restartQuiz()" class="bg-green-600 hover:bg-green-500 text-white font-bold px-6 py-3 rounded-full transition-all">🔄 إعادة الاختبار</button> <button onclick="showSection('certificate')" class="bg-gradient-to-r from-yellow-500 to-yellow-600 hover:from-yellow-400 hover:to-yellow-500 text-green-900 font-bold px-6 py-3 rounded-full transition-all">🏅 احصل على الشهادة</button>
+       </div>
+      </div>
+     </div>
+    </section><!-- Certificate Section -->
+    <section id="certificate-section" class="hidden fade-in-up">
+     <h2 class="text-2xl md:text-3xl font-bold text-center text-yellow-400 mb-6" style="font-family: 'Amiri', serif;">🏅 شهادة شكر وتقدير</h2><!-- Name Input -->
+     <div class="bg-white/10 backdrop-blur rounded-xl p-6 mb-6 border border-yellow-500/30"><label class="block text-yellow-200 font-bold mb-3 text-lg">أدخل اسمك للشهادة:</label> <input type="text" id="recipient-name" placeholder="اسمك هنا..." class="w-full px-4 py-3 rounded-lg bg-white/90 text-green-900 font-bold text-lg text-center focus:outline-none focus:ring-4 focus:ring-yellow-400" oninput="updateCertificate()">
+     </div><!-- Certificate -->
+     <div id="certificate" class="certificate-bg rounded-2xl p-8 md:p-12 shadow-2xl mb-6">
+      <div class="text-center"><!-- Header Decoration -->
+       <div class="flex justify-center items-center gap-4 mb-6"><span class="text-3xl">🇸🇦</span>
+        <div class="h-1 w-20 bg-gradient-to-r from-transparent via-green-600 to-transparent"></div><span class="text-3xl">⚔️</span>
+        <div class="h-1 w-20 bg-gradient-to-r from-transparent via-green-600 to-transparent"></div><span class="text-3xl">🇸🇦</span>
+       </div>
+       <h3 class="text-green-800 text-3xl md:text-4xl font-bold mb-2" style="font-family: 'Amiri', serif;">شهادة شكر وتقدير</h3>
+       <div class="my-6">
+        <p class="text-green-700 text-lg mb-2">تُقدَّم إلى</p>
+        <p id="certificate-name" class="text-green-900 text-2xl md:text-3xl font-bold py-3 px-6 border-b-4 border-yellow-500 inline-block min-w-64" style="font-family: 'Amiri', serif;">______________________</p>
+       </div>
+       <p class="text-green-700 text-lg leading-relaxed max-w-xl mx-auto mb-6">نشكركم على مشاركتكم المميزة في فعالية يوم العلم السعودي وإسهامكم في تعزيز الاعتزاز براية الوطن وهويته المجيدة</p><!-- Date -->
+       <div class="text-green-600 text-sm mb-8"><span id="certificate-date"></span>
+       </div><!-- Signatures Section -->
+       <div class="grid grid-cols-2 gap-8 mt-10 pt-8 border-t-2 border-green-600/30">
+        <div class="text-center">
+         <div class="h-16 mb-2"></div>
+         <p class="text-green-700 font-bold text-sm">الموجهة الطلابية</p>
+         <p class="text-green-900 font-bold text-sm">عائشة أحمد البارقي</p>
+        </div>
+        <div class="text-center">
+         <div class="h-16 mb-2"></div>
+         <p class="text-green-700 font-bold text-sm">مديرة المدرسة</p>
+         <p class="text-green-900 font-bold text-sm">عليه بلغيث الشهري</p>
+        </div>
+       </div><!-- Footer Decoration -->
+       <div class="flex justify-center items-center gap-2 text-yellow-600 mt-8"><span>✦</span> <span class="text-green-700 font-bold">مع خالص التقدير والاعتزاز</span> <span>✦</span>
+       </div>
+      </div>
+     </div>
+    </section><!-- Prayer Section -->
+    <section id="prayer-section" class="hidden fade-in-up">
+     <h2 class="text-2xl md:text-3xl font-bold text-center text-yellow-400 mb-6" style="font-family: 'Amiri', serif;">🤲 دعاء للوطن</h2>
+     <div class="bg-gradient-to-br from-green-800/80 to-green-900/80 backdrop-blur rounded-2xl p-8 md:p-12 border-2 border-yellow-500/50 shadow-2xl text-center"><!-- Decorative Top -->
+      <div class="flex justify-center items-center gap-3 mb-8"><span class="text-yellow-400 text-2xl">☆</span>
+       <div class="h-0.5 w-16 bg-gradient-to-r from-transparent via-yellow-400 to-transparent"></div><span class="text-yellow-400 text-3xl">🕌</span>
+       <div class="h-0.5 w-16 bg-gradient-to-r from-transparent via-yellow-400 to-transparent"></div><span class="text-yellow-400 text-2xl">☆</span>
+      </div>
+      <div class="pulse-glow">
+       <p class="text-white text-xl md:text-2xl leading-loose" style="font-family: 'Amiri', serif; line-height: 2.5;"><span class="text-yellow-400 text-2xl">❝</span> <br>
+         اللهم احفظ المملكة العربية السعودية قيادةً وشعبًا <br>
+         وأدم عليها الأمن والأمان والرخاء <br>
+         واحفظ رايتها خفّاقة عالية <br>
+         واجعل هذا الوطن دائم العز والمجد <br><span class="text-yellow-400 text-2xl">❞</span></p>
+      </div><!-- Amen Button --> <button id="amen-btn" onclick="sayAmen()" class="mt-8 bg-gradient-to-r from-yellow-500 to-yellow-600 hover:from-yellow-400 hover:to-yellow-500 text-green-900 font-bold text-xl px-10 py-4 rounded-full shadow-lg transform hover:scale-105 transition-all">🤲 آمين</button>
+      <div id="amen-response" class="hidden mt-6 text-yellow-300 text-xl font-bold">
+       ✨ تقبّل الله دعاءكم ✨
+      </div><!-- Decorative Bottom -->
+      <div class="flex justify-center items-center gap-3 mt-8"><span class="text-yellow-400">✦</span> <span class="text-yellow-400">✦</span> <span class="text-yellow-400">✦</span>
+      </div>
+     </div>
+    </section>
+   </main><!-- Footer -->
+   <footer class="text-center py-6 text-green-200/60 text-sm border-t border-green-700/30">
+    <p>🇸🇦 دام عزك يا وطن 🇸🇦</p>
+   </footer>
+  </div>
+  <script>
+    // Quiz Data
+    const quizData = [
+      {
+        question: 'ماذا كُتب على علم المملكة العربية السعودية؟',
+        options: [
+          'النشيد الوطني السعودي',
+          'عبارة التوحيد: لا إله إلا الله محمد رسول الله',
+          'اسم المملكة العربية السعودية',
+          'آية من القرآن الكريم'
+        ],
+        correct: 1
+      },
+      {
+        question: 'ماذا يرمز السيف الموجود في علم المملكة؟',
+        options: [
+          'القوة والعدل وتطبيق الشريعة',
+          'الزراعة والرخاء',
+          'السلام بين الدول',
+          'تاريخ الحروب فقط'
+        ],
+        correct: 0
+      },
+      {
+        question: 'لماذا لا يُنكّس علم المملكة العربية السعودية في أي مناسبة؟',
+        options: [
+          'لأنه مصنوع بطريقة خاصة',
+          'لأنه يحتوي على عبارة التوحيد المقدسة',
+          'لأنه علم جديد',
+          'لأنه أكبر من بقية الأعلام'
+        ],
+        correct: 1
+      }
+    ];
+
+    let currentQuestion = 0;
+    let score = 0;
+    let answered = false;
+
+    // Navigation
+    function showSection(section) {
+      document.querySelectorAll('main > section').forEach(s => s.classList.add('hidden'));
+      const targetSection = document.getElementById(`${section}-section`);
+      if (targetSection) {
+        targetSection.classList.remove('hidden');
+        targetSection.classList.add('fade-in-up');
+      }
+
+      document.querySelectorAll('.nav-btn').forEach(btn => {
+        btn.classList.remove('active');
+        if (btn.dataset.section === section) {
+          btn.classList.add('active');
+        }
+      });
+
+      if (section === 'quiz' && currentQuestion === 0 && !answered) {
+        renderQuestion();
+      }
+      if (section === 'certificate') {
+        setCertificateDate();
+      }
+    }
+
+    function updateHomeName() {
+      const name = document.getElementById('home-name-input').value.trim();
+    }
+
+    function updateHomeSchool() {
+      const school = document.getElementById('home-school-input').value.trim();
+    }
+
+    function updateHomeGuide() {
+      const guide = document.getElementById('home-guide-input').value.trim();
+    }
+
+    function proceedToQuiz() {
+      updateHomeName();
+      updateHomeSchool();
+      updateHomeGuide();
+      showSection('quiz');
+    }
+
+    // Quiz Functions
+    function renderQuestion() {
+      const quiz = quizData[currentQuestion];
+      const container = document.getElementById('quiz-container');
+      
+      container.innerHTML = `
+        <h3 class="text-xl md:text-2xl font-bold text-white mb-6 text-center">${quiz.question}</h3>
+        <div class="space-y-3">
+          ${quiz.options.map((opt, idx) => `
+            <button onclick="selectAnswer(${idx})" class="option-btn w-full text-right p-4 rounded-xl bg-white/90 text-green-900 font-bold hover:bg-yellow-100 border-2 border-transparent" data-idx="${idx}">
+              <span class="inline-block w-8 h-8 rounded-full bg-green-600 text-white text-center leading-8 ml-3">${['أ', 'ب', 'ج', 'د'][idx]}</span>
+              ${opt}
+            </button>
+          `).join('')}
+        </div>
+        <div id="feedback" class="mt-6 text-center hidden"></div>
+      `;
+
+      document.getElementById('progress-bar').style.width = `${(currentQuestion / quizData.length) * 100}%`;
+      document.getElementById('progress-text').textContent = `السؤال ${currentQuestion + 1} من ${quizData.length}`;
+    }
+
+    function selectAnswer(idx) {
+      if (answered) return;
+      answered = true;
+
+      const quiz = quizData[currentQuestion];
+      const buttons = document.querySelectorAll('.option-btn');
+      const feedback = document.getElementById('feedback');
+
+      buttons.forEach((btn, i) => {
+        btn.disabled = true;
+      });
+
+      if (idx === quiz.correct) {
+        score++;
+        feedback.innerHTML = '<p class="text-green-400 text-xl font-bold">✅ إجابة صحيحة! أحسنت!</p>';
+      } else {
+        feedback.innerHTML = `<p class="text-red-400 text-xl font-bold">❌ إجابة خاطئة</p>`;
+      }
+      feedback.classList.remove('hidden');
+
+      setTimeout(() => {
+        if (currentQuestion < quizData.length - 1) {
+          currentQuestion++;
+          answered = false;
+          renderQuestion();
+        } else {
+          showResults();
+        }
+      }, 2000);
+    }
+
+    function showResults() {
+      document.getElementById('quiz-container').classList.add('hidden');
+      document.getElementById('quiz-results').classList.remove('hidden');
+      document.getElementById('progress-bar').style.width = '100%';
+      document.getElementById('progress-text').textContent = 'اكتمل الاختبار';
+      document.getElementById('score-text').textContent = `حصلت على ${score} من ${quizData.length} إجابات صحيحة`;
+    }
+
+    function restartQuiz() {
+      currentQuestion = 0;
+      score = 0;
+      answered = false;
+      document.getElementById('quiz-container').classList.remove('hidden');
+      document.getElementById('quiz-results').classList.add('hidden');
+      renderQuestion();
+    }
+
+    function updateCertificate() {
+      const name = document.getElementById('recipient-name').value.trim();
+      const certName = document.getElementById('certificate-name');
+      certName.textContent = name || '______________________';
+    }
+
+    function setCertificateDate() {
+      const options = { year: 'numeric', month: 'long', day: 'numeric' };
+      const date = new Date().toLocaleDateString('ar-SA', options);
+      document.getElementById('certificate-date').textContent = date;
+      
+      const homeName = document.getElementById('home-name-input')?.value.trim();
+      if (homeName && !document.getElementById('recipient-name').value) {
+        document.getElementById('recipient-name').value = homeName;
+        updateCertificate();
+      }
+    }
+
+    // Prayer Functions
+    function sayAmen() {
+      const btn = document.getElementById('amen-btn');
+      const response = document.getElementById('amen-response');
+      
+      btn.classList.add('scale-110');
+      setTimeout(() => btn.classList.remove('scale-110'), 200);
+      
+      response.classList.remove('hidden');
+      response.classList.add('fade-in-up');
+    }
+
+    // Initialize
+    setCertificateDate();
+  </script>
+ <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9da60322970cee97',t:'MTc3MzE4NDQzMC4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
